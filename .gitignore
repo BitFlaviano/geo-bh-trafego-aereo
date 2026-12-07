@@ -1,0 +1,18 @@
+# Dados brutos volumosos (regeraveis pelos scripts)
+01_raw_data/*.json
+01_raw_data/airports.csv
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Rascunhos de e-mail e anexos gerados
+EMAIL_PARA_PROFESSOR*
+IMAGENS_PARA_EMAIL.zip
+opencode-pair-qr.png
+
+# Arquivos temporarios do Windows/Office
+~$*
+*.tmp
