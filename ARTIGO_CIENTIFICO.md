@@ -1,8 +1,8 @@
 # Amostragem de rastros ADS-B na Região Metropolitana de Belo Horizonte: viabilidade de um pipeline aberto e limites para inferir exposição ao ruído aeronáutico
 
 **Autor:** Flaviano Sousa Porto  
-**Instituição:** [preencher]  
-**Orientador(a):** [preencher]  
+**Instituição:** Puc Minas - Campus Lourdes 
+**Orientador(a):** Rafael Mazoni  
 **Trabalho Orientado Geo — Análise Geoespacial Aplicada a Problemas Urbanos**  
 **Versão revisada:** 06/12/2026
 
